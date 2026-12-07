@@ -1,5 +1,4 @@
 #include<stdio.h>
-
 int reverse(int n){
     int digit, rev = 0;
     while(n !=0){
